@@ -17,5 +17,7 @@
     <Project Path="lesson13-homework/lesson13-homework.csproj" Id="1be90a9c-02bc-4e28-8dfa-18c63fe71896" />
     <Project Path="lesson14-homework/lesson14-homework.csproj" Id="da37e795-3d57-436e-88c7-8cfc26df1a8f" />
     <Project Path="lesson15-homework/lesson15-homework.csproj" Id="bf2148be-bd03-4a9e-aec9-0acda678b80d" />
+    <Project Path="lesson16-homework/lesson16-homework.csproj" Id="a23a1162-71b4-4106-9d50-1357753f46a8" />
+    <Project Path="lesson17-homework/lesson17-homework.csproj" Id="1dfd2d72-dec5-4d98-9b57-d82b71e4a151" />
   </Folder>
 </Solution>
